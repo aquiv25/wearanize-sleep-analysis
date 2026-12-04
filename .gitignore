@@ -1,0 +1,30 @@
+# Data and cache
+data/
+datasets/
+cache/
+.cache/
+
+# Experiment outputs
+results/
+outputs/
+checkpoints/
+logs/
+runs/
+wandb/
+lightning_logs/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environment
+.venv/
+venv/
+.env
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
